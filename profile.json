@@ -1,0 +1,12 @@
+{
+  "name": "Esha Tahir",
+  "tagline": "Backend engineer building reliable APIs and automation.",
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/esha-tahir",
+    "Email"   :    "eshatahir011@gmail.com"
+  },
+  "skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"],
+  "featured": [],
+  "hide": [],
+  "max_projects": 6
+}
