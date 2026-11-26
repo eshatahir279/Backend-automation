@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "profile-automator"
+version = "0.1.0"
+description = "Audits your GitHub repos like a recruiter would and keeps your profile README fresh."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []            # core is standard-library only
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+profile-automator = "profile_automator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
