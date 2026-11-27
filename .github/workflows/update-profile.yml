@@ -1,8 +1,8 @@
 name: Update profile README
 on:
   schedule:
-    - cron: "0 3 * * *"        # daily, 03:00 UTC
-  workflow_dispatch:           # manual "Run workflow" button
+    - cron: "0 3 * * *"       
+  workflow_dispatch:           
 
 jobs:
   update:
@@ -15,6 +15,6 @@ jobs:
       - run: pip install .
       - name: Regenerate and publish README
         env:
-          # Fine-grained PAT with "Contents: read & write" on your <username>/<username> repo.
+
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: profile-automator update "${{ vars.GH_USERNAME || github.repository_owner }}" --config profile.json
